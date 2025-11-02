@@ -1,0 +1,28 @@
+{
+  "name": "we-mp-auto-scan",
+  "version": "1.0.0",
+  "description": "Automation workflow for WeChat QR code scanning using adb and WERSS API.",
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "start:prod": "node dist/index.js"
+  },
+  "keywords": [
+    "wechat",
+    "automation",
+    "adb",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
